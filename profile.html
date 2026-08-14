@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile - Meal Mentor</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f4f4f9;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 400px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .profile-details p {
+      font-size: 18px;
+      color: #555;
+    }
+
+    button {
+      background-color: #28a745;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 20px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Your Profile</h2>
+    <div class="profile-details">
+      <p><strong>Name:</strong> <span id="user-name">Loading...</span></p>
+      <p><strong>Email Address:</strong> <span id="user-email">Loading...</span></p>
+    </div>
+    <button onclick="goBack()">Go Back</button>
+  </div>
+
+  <script>
+    // Fetch the user profile data (email and name)
+    async function fetchUserProfile() {
+      try {
+        const response = await fetch('http://localhost:3000/profile');
+        
+        if (!response.ok) {
+          throw new Error('No user logged in');
+        }
+
+        const userData = await response.json();
+        
+        // Update profile name and email dynamically
+        document.getElementById('user-name').textContent = userData.name || 'Unknown Name';
+        document.getElementById('user-email').textContent = userData.email || 'No email available';
+      } catch (error) {
+        console.error('Failed to fetch user profile:', error);
+        document.getElementById('user-name').textContent = 'Error loading name.';
+        document.getElementById('user-email').textContent = 'Error loading email.';
+      }
+    }
+
+    // Go back to the previous page
+    function goBack() {
+      window.history.back();
+    }
+
+    // Call function to fetch user profile when page loads
+    fetchUserProfile();
+  </script>
+</body>
+</html>

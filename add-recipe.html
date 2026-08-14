@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Recipe</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f7fa;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header, footer {
+            background-color: #007bff;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .logo img {
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        .logo span {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .auth-buttons button {
+            padding: 8px 16px;
+            background-color: #0056b3;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+        }
+
+        .auth-buttons button:hover {
+            background-color: #003b7d;
+        }
+
+        main {
+            padding: 30px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .form-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-container label {
+            font-size: 1rem;
+            color: #333;
+        }
+
+        .form-container input, .form-container textarea {
+            padding: 12px;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .form-container button {
+            padding: 12px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+
+        .form-container button:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        footer button {
+            padding: 10px 20px;
+            background-color: #6c757d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer button:hover {
+            background-color: #5a6268;
+        }
+
+        .help-menu {
+            background-color: #f1f1f1;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .help-menu h3 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .help-menu ul {
+            padding-left: 20px;
+            font-size: 1rem;
+            color: #555;
+        }
+
+        .help-menu ul li {
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="Mentor Logo">
+        <span>Meal Mentor</span>
+    </div>
+    <div class="auth-buttons">
+        <button onclick="window.location.href='profile.html';">Profile</button>
+    </div>
+</header>
+
+<main>
+    <h2>Add a New Recipe</h2>
+    <div class="form-container">
+        <label for="name">Recipe Name</label>
+        <input type="text" id="name" placeholder="Enter recipe name">
+
+        <label for="image">Image URL</label>
+        <input type="url" id="image" placeholder="Enter image URL">
+
+        <label for="ingredients">Ingredients (comma separated)</label>
+        <input type="text" id="ingredients" placeholder="Ingredient1, Ingredient2, ...">
+
+        <label for="instructions">Instructions (comma separated)</label>
+        <textarea id="instructions" placeholder="Step 1, Step 2, ..."></textarea>
+
+        <label for="video">Video URL</label>
+        <input type="url" id="video" placeholder="Enter YouTube video link">
+
+        <button onclick="saveRecipe()">Save Recipe</button>
+    </div>
+
+    <div class="help-menu">
+        <h3>How to Fill the Form</h3>
+        <ul>
+            <li><strong>Recipe Name:</strong> Enter the name of the recipe.</li>
+            <li><strong>Image URL:</strong> Provide the URL of the image you want to associate with the recipe (e.g., an image link from a web source).</li>
+            <li><strong>Ingredients:</strong> List the ingredients separated by commas (e.g., "egg, flour, sugar").</li>
+            <li><strong>Instructions:</strong> Provide the recipe steps separated by commas (e.g., "Mix ingredients, Bake for 20 minutes").</li>
+            <li><strong>Video URL:</strong> Paste the YouTube video link related to the recipe.</li>
+        </ul>
+    </div>
+</main>
+
+<footer>
+    <button onclick="window.history.back();">Go Back</button>
+</footer>
+
+<script>
+function saveRecipe() {
+    const name = document.getElementById("name").value;
+    const image = document.getElementById("image").value;
+    const ingredients = document.getElementById("ingredients").value.split(',').map(item => item.trim());
+    const instructions = document.getElementById("instructions").value.split(',').map(item => item.trim());
+    const video = document.getElementById("video").value;
+
+    const newRecipe = {
+        name: name,
+        image: image,
+        ingredients: ingredients,
+        instructions: instructions,
+        video: video
+    };
+
+    // Check if required fields are filled
+    if (!newRecipe.name || !newRecipe.image || !newRecipe.ingredients.length || !newRecipe.instructions.length || !newRecipe.video) {
+        alert('Please fill in all the fields.');
+        return;
+    }
+
+    // Send the recipe data to the backend server (Express API)
+    fetch('http://localhost:3000/api/recipes', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(newRecipe),
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.message === 'Recipe saved successfully!') {
+            alert('Recipe added successfully!');
+            window.location.href = "meal-selection.html"; // Redirect to another page after success
+        } else {
+            alert('Error saving recipe: ' + data.message);
+        }
+    })
+    .catch(error => {
+        console.error('Error saving recipe:', error);
+        alert('There was an error while saving the recipe.');
+    });
+}
+</script>
+
+</body>
+</html>

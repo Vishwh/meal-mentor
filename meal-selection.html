@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="Mentor Logo">
+        <span>Meal Mentor</span>
+    </div>
+    <div class="auth-buttons">
+        <button onclick="window.location.href='profile.html';">Profile</button>
+    </div>
+    <div class="header-tabs">
+        <!-- Add Recipe Tab -->
+        <button class="add-recipe-tab" onclick="window.location.href='add-recipe.html';">Add Recipe</button>
+    </div>
+</header>
+
+<main>
+    <div class="meal-selection">
+        <!-- Pantry List -->
+        <div class="pantry-list">
+            <h2>My Pantry</h2>
+            <input type="text" id="ingredient" placeholder="Add ingredients..." />
+            <button id="add-ingredient" style="color: green; background-color: red;">Add Ingredient</button>
+            <ul id="ingredient-list"></ul>
+        </div>
+
+        <!-- Work Phase: Today's Meal & Recipe Search -->
+        <div class="work-phase">
+            <h2>Today's Meal</h2>
+            <input type="text" id="recipe-name" placeholder="Enter Recipe Name..." />
+            <button onclick="searchRecipe()">Get Recipe</button>
+
+            <!-- Popular Categories Section -->
+            <div class="popular-categories">
+                <h2>Popular Categories</h2>
+                <div class="categories">
+                    <!-- Category: Indian -->
+                    <div class="category">
+                        <h3>Indian</h3>
+                        <div class="food-items">
+                            <div class="food-item">Butter Chicken</div>
+                            <div class="food-item">Paneer Tikka</div>
+                            <div class="food-item">Biryani</div>
+                        </div>
+                    </div>
+                    <!-- Category: Korean -->
+                    <div class="category">
+                        <h3>Korean</h3>
+                        <div class="food-items">
+                            <div class="food-item">Bibimbap</div>
+                            <div class="food-item">Kimchi</div>
+                            <div class="food-item">Bulgogi</div>
+                        </div>
+                    </div>
+                    <!-- Category: Italian -->
+                    <div class="category">
+                        <h3>Italian</h3>
+                        <div class="food-items">
+                            <div class="food-item">Pizza</div>
+                            <div class="food-item">Pasta</div>
+                            <div class="food-item">Risotto</div>
+                        </div>
+                    </div>
+                    <!-- Category: Chinese -->
+                    <div class="category">
+                        <h3>Chinese</h3>
+                        <div class="food-items">
+                            <div class="food-item">Sweet and Sour Chicken</div>
+                            <div class="food-item">Spring Rolls</div>
+                            <div class="food-item">Kung Pao Chicken</div>
+                        </div>
+                    </div>
+                    <!-- Category: Mexican -->
+                    <div class="category">
+                        <h3>Mexican</h3>
+                        <div class="food-items">
+                            <div class="food-item">Tacos</div>
+                            <div class="food-item">Burritos</div>
+                            <div class="food-item">Guacamole</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Meals -->
+        <div class="featured-picks">
+            <h2>Featured Picks</h2>
+            <div class="picks">
+                <div class="pick">
+                    <img src="pasta.jpg" alt="Meal 1">
+                    <h4>Pasta Primavera</h4>
+                </div>
+                <div class="pick">
+                    <img src="chilli chicken.jpg" alt="Meal 2">
+                    <h4>Chilli Chicken</h4>
+                </div>
+                <div class="pick">
+                    <img src="caesar.jpg" alt="Meal 3">
+                    <h4>Caesar Salad</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <button onclick="window.location.href='index.html';">Back to Home</button>
+</footer>
+
+<script src="meal-selection.js"></script>
+
+</body>
+</html>

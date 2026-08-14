@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Mentor</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .home-hero {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #f4f7fc, #ffffff);
+        }
+        .hero-content { max-width: 800px; }
+        .hero-content h1 { font-size: 52px; color: #28a745; margin-bottom: 15px; }
+        .hero-content h2 { font-size: 30px; color: #333; margin-bottom: 15px; }
+        .hero-content p { font-size: 18px; color: #666; margin-bottom: 30px; }
+        .home-buttons { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .home-buttons a {
+            text-decoration: none; display: inline-block; padding: 13px 25px;
+            border-radius: 8px; font-size: 16px; font-weight: bold;
+        }
+        .primary-btn { background-color: #28a745; color: white; }
+        .secondary-btn { background-color: white; color: #28a745; border: 2px solid #28a745; }
+        .features { padding: 40px 30px; background-color: white; }
+        .features h2 { text-align: center; color: #333; margin-bottom: 30px; }
+        .feature-grid {
+            max-width: 1000px; margin: auto; display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;
+        }
+        .feature-card {
+            padding: 25px; text-align: center; background-color: #f9f9f9;
+            border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+        }
+        .feature-card h3 { color: #28a745; margin-bottom: 10px; }
+        .feature-card p { color: #666; }
+        .home-footer { text-align: center; padding: 20px; background-color: #28a745; color: white; }
+        .home-footer p { margin: 0; }
+        @media (max-width: 600px) {
+            .hero-content h1 { font-size: 40px; }
+            .hero-content h2 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <span>🍴 Meal Mentor</span>
+    </div>
+    <div class="auth-buttons">
+        <button onclick="window.location.href='login.html';">Login</button>
+        <button onclick="window.location.href='signup.html';">Sign Up</button>
+    </div>
+</header>
+
+<main>
+    <section class="home-hero">
+        <div class="hero-content">
+            <h1>Meal Mentor</h1>
+            <h2>Your Personal Recipe & Meal Planner</h2>
+            <p>
+                Plan your meals, manage your pantry, discover recipes,
+                and add your own favorite recipes in one place.
+            </p>
+            <div class="home-buttons">
+                <a href="meal-selection.html" class="primary-btn">Plan My Meal</a>
+                <a href="signup.html" class="secondary-btn">Create Account</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>What You Can Do</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>🍳 Plan Meals</h3>
+                <p>Choose a recipe and plan what you want to eat.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🥕 Manage Pantry</h3>
+                <p>Keep track of ingredients available in your pantry.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📖 Find Recipes</h3>
+                <p>Search for recipes and view their ingredients and instructions.</p>
+            </div>
+            <div class="feature-card">
+                <h3>➕ Add Recipes</h3>
+                <p>Add your own recipes with ingredients, instructions, images and videos.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="home-footer">
+    <p>© 2026 Meal Mentor | Plan. Cook. Enjoy.</p>
+</footer>
+
+</body>
+</html>
+

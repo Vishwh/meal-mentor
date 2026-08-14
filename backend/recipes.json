@@ -1,0 +1,456 @@
+[
+  {
+    "name": "Tandoori Chicken",
+    "image": "https://www.example.com/tandoori-chicken.jpg",
+    "ingredients": [
+      "Chicken (4 pieces, bone-in)",
+      "Yogurt (100g)",
+      "Tandoori Masala (2 tbsp)",
+      "Garlic Paste (1 tsp)",
+      "Ginger Paste (1 tsp)",
+      "Lemon Juice (2 tbsp)",
+      "Salt (to taste)"
+    ],
+    "instructions": [
+      "In a bowl, mix yogurt, tandoori masala, garlic paste, ginger paste, lemon juice, and salt.",
+      "Marinate the chicken in this mixture for at least 2 hours or overnight.",
+      "Preheat your oven to 400°F (200°C).",
+      "Place the chicken on a baking tray and cook for 30-35 minutes or until cooked through.",
+      "Serve hot with naan or rice."
+    ],
+    "video": "https://www.youtube.com/watch?v=12345ABCDE"
+  },
+  {
+    "name": "Veggie Pizza",
+    "image": "https://www.example.com/veggie-pizza.jpg",
+    "ingredients": [
+      "Pizza Dough",
+      "Tomato Sauce",
+      "Mozzarella Cheese",
+      "Bell Peppers",
+      "Olives",
+      "Onion"
+    ],
+    "instructions": [
+      "Preheat the oven to 475°F (245°C).",
+      "Roll out the pizza dough on a baking sheet.",
+      "Spread tomato sauce over the dough, then layer with mozzarella cheese.",
+      "Top with bell peppers, olives, and onions.",
+      "Bake for 12-15 minutes or until the crust is golden and cheese is melted.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/watch?v=1234567890"
+  },
+  {
+    "name": "Pasta Primavera",
+    "image": "https://www.example.com/pasta-primavera.jpg",
+    "ingredients": [
+      "Pasta",
+      "Olive Oil",
+      "Garlic",
+      "Mixed Vegetables",
+      "Parmesan",
+      "Basil"
+    ],
+    "instructions": [
+      "Cook pasta according to package instructions and set aside.",
+      "Heat olive oil in a pan, then sauté garlic until fragrant.",
+      "Add mixed vegetables and cook for 5-7 minutes until tender.",
+      "Toss the cooked pasta with the vegetables and add grated Parmesan.",
+      "Top with chopped basil and serve hot."
+    ],
+    "video": "https://www.youtube.com/watch?v=23456789ABC"
+  },
+  {
+    "name": "Samosa",
+    "image": "https://www.example.com/samosa.jpg",
+    "ingredients": [
+      "Potatoes (2 large)",
+      "Onion (1, chopped)",
+      "Green Chilies (2, chopped)",
+      "Cumin Seeds (1 tsp)",
+      "Coriander Powder (1 tsp)",
+      "Turmeric Powder (1/2 tsp)",
+      "Samosa Wrappers",
+      "Oil (for frying)"
+    ],
+    "instructions": [
+      "Heat oil in a pan and sauté cumin seeds until they splutter.",
+      "Add chopped onions and green chilies, then cook until the onions soften.",
+      "Add boiled and mashed potatoes along with coriander powder, turmeric, and salt. Mix well.",
+      "Allow the mixture to cool and shape it into small portions.",
+      "Place each portion in the samosa wrappers, folding and sealing them.",
+      "Heat oil in a pan and fry the samosas until golden and crispy.",
+      "Serve with chutney."
+    ],
+    "video": "https://www.youtube.com/watch?v=34567890DEF"
+  },
+  {
+    "name": "Chole Bhature",
+    "image": "https://www.example.com/chole-bhature.jpg",
+    "ingredients": [
+      "Chickpeas (1 cup)",
+      "Onion (1, chopped)",
+      "Tomatoes (2, chopped)",
+      "Ginger-Garlic Paste (1 tbsp)",
+      "Coriander Powder (1 tsp)",
+      "Cumin Seeds (1 tsp)",
+      "Salt (to taste)",
+      "Bhature Dough"
+    ],
+    "instructions": [
+      "Cook chickpeas in a pressure cooker with water until tender.",
+      "In a pan, heat oil and sauté cumin seeds, onions, and ginger-garlic paste until golden.",
+      "Add tomatoes, coriander powder, and salt. Cook until the tomatoes soften.",
+      "Add cooked chickpeas and cook for 10 minutes, adding water as needed for consistency.",
+      "For bhature, roll out dough and fry in hot oil until puffed and golden.",
+      "Serve the chole with fresh bhature."
+    ],
+    "video": "https://www.youtube.com/watch?v=45678901GHI"
+  },
+  {
+    "name": "Margarita Pizza",
+    "image": "https://www.example.com/margarita-pizza.jpg",
+    "ingredients": [
+      "Pizza Dough",
+      "Tomato Sauce",
+      "Mozzarella Cheese",
+      "Fresh Basil",
+      "Olive Oil"
+    ],
+    "instructions": [
+      "Preheat the oven to 475°F (245°C).",
+      "Roll out the pizza dough on a baking sheet.",
+      "Spread tomato sauce over the dough, and top with mozzarella cheese.",
+      "Bake for 10-12 minutes until the crust is golden and cheese is bubbling.",
+      "Top with fresh basil leaves and drizzle with olive oil before serving."
+    ],
+    "video": "https://www.youtube.com/watch?v=56789012JKL"
+  },
+  {
+    "name": "Chicken Shawarma",
+    "image": "https://www.example.com/chicken-shawarma.jpg",
+    "ingredients": [
+      "Chicken Thighs (500g)",
+      "Yogurt (100g)",
+      "Garlic (2 cloves, minced)",
+      "Lemon Juice (2 tbsp)",
+      "Cumin Powder (1 tsp)",
+      "Coriander Powder (1 tsp)",
+      "Olive Oil (2 tbsp)"
+    ],
+    "instructions": [
+      "In a bowl, mix yogurt, garlic, lemon juice, cumin, coriander, and olive oil.",
+      "Marinate chicken in this mixture for at least 2 hours or overnight.",
+      "Grill the chicken on medium heat for 6-8 minutes per side or until fully cooked.",
+      "Serve with pita bread, garlic sauce, and pickles."
+    ],
+    "video": "https://www.youtube.com/watch?v=67890123LMN"
+  },
+  {
+    "name": "Falafel",
+    "image": "https://www.example.com/falafel.jpg",
+    "ingredients": [
+      "Chickpeas (1 cup, soaked)",
+      "Onion (1, chopped)",
+      "Garlic (2 cloves, minced)",
+      "Parsley (1/4 cup, chopped)",
+      "Cumin (1 tsp)",
+      "Baking Powder (1 tsp)",
+      "Flour (1/4 cup)",
+      "Oil (for frying)"
+    ],
+    "instructions": [
+      "In a food processor, blend chickpeas, onion, garlic, parsley, cumin, and baking powder until smooth.",
+      "Add flour and pulse to combine.",
+      "Shape the mixture into small balls or patties.",
+      "Heat oil in a frying pan and cook the falafel until golden brown.",
+      "Serve with pita, hummus, and salad."
+    ],
+    "video": "https://www.youtube.com/watch?v=78901234OPQ"
+  },
+  {
+    "name": "Chili Cheese Fries",
+    "image": "https://www.example.com/chili-cheese-fries.jpg",
+    "ingredients": [
+      "French Fries",
+      "Chili",
+      "Cheddar Cheese (1/2 cup, shredded)",
+      "Jalapeños (2, sliced)"
+    ],
+    "instructions": [
+      "Cook French fries according to instructions.",
+      "Top the fries with hot chili and shredded cheddar cheese.",
+      "Place under a broiler for 2-3 minutes until cheese melts.",
+      "Garnish with sliced jalapeños and serve hot."
+    ],
+    "video": "https://www.youtube.com/watch?v=89012345RST"
+  },
+  {
+    "name": "Baked Ziti",
+    "image": "https://www.example.com/baked-ziti.jpg",
+    "ingredients": [
+      "Ziti Pasta (200g)",
+      "Tomato Sauce (1 cup)",
+      "Ricotta Cheese (1/2 cup)",
+      "Mozzarella Cheese (1 cup, shredded)",
+      "Parmesan Cheese (1/4 cup, grated)"
+    ],
+    "instructions": [
+      "Cook ziti pasta according to package instructions and drain.",
+      "Mix pasta with tomato sauce and ricotta cheese.",
+      "Transfer to a baking dish and top with mozzarella and Parmesan cheese.",
+      "Bake at 375°F (190°C) for 20-25 minutes until cheese is bubbly and golden."
+    ],
+    "video": "https://www.youtube.com/watch?v=90123456UVW"
+  },
+  {
+    "name": "Baigan Ka Bharta",
+    "image": "https://www.example.com/baigan-ka-bharta.jpg",
+    "ingredients": [
+      "Eggplant (1 large)",
+      "Onion (1, chopped)",
+      "Tomato (1, chopped)",
+      "Garlic (2 cloves, minced)",
+      "Cumin Seeds (1 tsp)",
+      "Turmeric Powder (1/2 tsp)",
+      "Coriander Powder (1 tsp)",
+      "Cilantro (for garnish)"
+    ],
+    "instructions": [
+      "Roast the eggplant on an open flame until the skin is charred.",
+      "Peel the skin and mash the flesh.",
+      "Heat oil in a pan and sauté cumin seeds, onions, and garlic.",
+      "Add tomatoes, turmeric, and coriander powder, and cook until soft.",
+      "Add the mashed eggplant, mix well, and cook for another 5-7 minutes.",
+      "Garnish with cilantro and serve hot."
+    ],
+    "video": "https://www.youtube.com/watch?v=01234567XYZ"
+  },
+  {
+    "name": "Momos",
+    "image": "https://www.example.com/momos.jpg",
+    "ingredients": [
+      "All-purpose flour (1 cup)",
+      "Cabbage (1/2 cup, shredded)",
+      "Carrot (1, grated)",
+      "Ginger (1 tsp, minced)",
+      "Garlic (2 cloves, minced)",
+      "Soy Sauce (1 tbsp)",
+      "Salt (to taste)"
+    ],
+    "instructions": [
+      "Make a dough using flour and water. Roll into small circles.",
+      "Prepare the filling by mixing cabbage, carrot, ginger, garlic, soy sauce, and salt.",
+      "Place the filling on each dough circle and fold to seal.",
+      "Steam the momos for 15-20 minutes or until cooked.",
+      "Serve with dipping sauce."
+    ],
+    "video": "https://www.youtube.com/watch?v=23456789ZYX"
+  },
+  {
+    "name": "Fried Rice",
+    "image": "https://www.example.com/fried-rice.jpg",
+    "ingredients": [
+      "Rice (1 cup, cooked)",
+      "Carrot (1, chopped)",
+      "Green Beans (1/2 cup, chopped)",
+      "Green Onion (2 stalks, chopped)",
+      "Soy Sauce (2 tbsp)",
+      "Egg (1, beaten)"
+    ],
+    "instructions": [
+      "Heat oil in a wok and scramble the egg.",
+      "Add chopped vegetables and cook for 3-4 minutes.",
+      "Add the rice and soy sauce. Stir fry for 5-7 minutes.",
+      "Garnish with green onion and serve hot."
+    ],
+    "video": "https://www.youtube.com/watch?v=34567890ABC"
+  },
+  {
+    "name": "Noodles",
+    "image": "https://www.example.com/noodles.jpg",
+    "ingredients": [
+      "Noodles (200g)",
+      "Carrot (1, julienned)",
+      "Bell Pepper (1, sliced)",
+      "Soy Sauce (2 tbsp)",
+      "Garlic (2 cloves, minced)",
+      "Chili Sauce (1 tbsp)"
+    ],
+    "instructions": [
+      "Cook noodles according to package instructions.",
+      "Heat oil in a pan and sauté garlic, carrots, and bell pepper.",
+      "Add cooked noodles, soy sauce, and chili sauce. Stir-fry for 2-3 minutes.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/watch?v=45678901DEF"
+  },
+  {
+    "name": "Chili Potato",
+    "image": "https://somethingiscooking.com/wp-content/uploads/2016/11/Honey-Chilli-Potatoes2.jpg",
+    "ingredients": [
+      "Potatoes (3, cubed)",
+      "Green Chilies (3, slit)",
+      "Soy Sauce (1 tbsp)",
+      "Tomato Ketchup (2 tbsp)",
+      "Garlic (2 cloves, minced)"
+    ],
+    "instructions": [
+      "Fry the potato cubes until golden and crispy.",
+      "In a pan, sauté garlic and green chilies.",
+      "Add soy sauce and ketchup, and mix well.",
+      "Add fried potatoes and toss to coat. Cook for 2-3 minutes.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/watch?v=56789012OPQ"
+  },
+  {
+    "name": "Soup",
+    "image": "https://www.example.com/soup.jpg",
+    "ingredients": [
+      "Carrot (1, chopped)",
+      "Onion (1, chopped)",
+      "Garlic (2 cloves, minced)",
+      "Vegetable Stock (2 cups)",
+      "Salt (to taste)"
+    ],
+    "instructions": [
+      "Sauté onions and garlic in oil until soft.",
+      "Add chopped carrots and vegetable stock.",
+      "Simmer for 15-20 minutes until the vegetables are tender.",
+      "Blend the soup until smooth and season with salt."
+    ],
+    "video": "https://www.youtube.com/watch?v=67890123RST"
+  },
+  {
+    "name": "Cake",
+    "image": "https://www.example.com/cake.jpg",
+    "ingredients": [
+      "Flour (1 cup)",
+      "Sugar (1 cup)",
+      "Egg (1)",
+      "Butter (1/2 cup)",
+      "Baking Powder (1 tsp)"
+    ],
+    "instructions": [
+      "Preheat the oven to 350°F (175°C).",
+      "Mix flour, sugar, butter, egg, and baking powder.",
+      "Pour the batter into a greased baking pan.",
+      "Bake for 25-30 minutes until a toothpick comes out clean.",
+      "Let it cool and serve."
+    ],
+    "video": "https://www.youtube.com/watch?v=78901234UVW"
+  },
+  {
+    "name": "Kaju Katli",
+    "image": "https://www.example.com/kaju-katli.jpg",
+    "ingredients": [
+      "Cashews (1 cup)",
+      "Sugar (1/2 cup)",
+      "Water (1/4 cup)",
+      "Cardamom Powder (1/4 tsp)"
+    ],
+    "instructions": [
+      "Grind cashews into a fine powder.",
+      "In a pan, heat sugar and water to make a syrup.",
+      "Add cashew powder and cardamom to the syrup, and cook until it thickens.",
+      "Let it cool slightly, then roll into a thin layer and cut into pieces."
+    ],
+    "video": "https://www.youtube.com/watch?v=89012345XYZ"
+  },
+  {
+    "name": "Ice Cream",
+    "image": "https://www.example.com/ice-cream.jpg",
+    "ingredients": [
+      "Cream (1 cup)",
+      "Sugar (1/2 cup)",
+      "Vanilla Extract (1 tsp)"
+    ],
+    "instructions": [
+      "Whisk cream and sugar together until the sugar dissolves.",
+      "Add vanilla extract and freeze for 4-6 hours.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/watch?v=90123456ABC"
+  },
+  {
+    "name": "French fries",
+    "image": "https://media.istockphoto.com/id/966934632/photo/appetizing-french-fries-in-a-bowl.jpg?s=2048x2048&w=is&k=20&c=dMUdvvI2aE0F5nkG12yb6jMTryWFaE7sWkS04JkXlAo=",
+    "ingredients": [
+      "Potatoes",
+      "Vegetable oil",
+      "Salt",
+      "Water",
+      "Ice cubes"
+    ],
+    "instructions": [
+      "Peel the potatoes",
+      "Cut into thin strips of equal size for even cooking",
+      "Soak the potato strips in cold water mixed with ice cubes for 30 minutes to remove excess starch and enhance crispiness",
+      "Drain the potatoes and pat them completely dry with a clean kitchen towel",
+      "Heat vegetable oil in a deep pan or fryer to 325°F (165°C)",
+      "Fry the potatoes in small batches for 4-5 minutes to cook them through without browning",
+      "Remove and let them rest on a paper towel to drain excess oil",
+      "Increase the oil temperature to 375°F (190°C)",
+      "Fry the pre-cooked potatoes again in small batches until golden and crispy (about 2-3 minutes)",
+      "Remove and place on fresh paper towels to drain",
+      "Sprinkle salt generously over the fries while they are still hot",
+      "Serve immediately with your favorite dip."
+    ],
+    "video": "https://youtu.be/hrozhYx_mQE?si=Nw_VngA69brpRG2m"
+  },
+  {
+    "name": "Paneer Tikka",
+    "image": "https://t4.ftcdn.net/jpg/08/24/35/61/360_F_824356146_wskBHp7Ft3lRXcF37fCWRFUYtZESvVSs.jpg",
+    "ingredients": [
+      "Paneer (cottage cheese)",
+      "Yogurt",
+      "Gram flour (besan)",
+      "Ginger-garlic paste",
+      "Lemon juice",
+      "Red chili powder",
+      "Turmeric powder",
+      "Garam masala",
+      "Coriander powder",
+      "Cumin powder",
+      "Chaat masala",
+      "Salt",
+      "Oil",
+      "Bell peppers",
+      "Onions",
+      "Skewers"
+    ],
+    "instructions": [
+      "Cut paneer into cubes",
+      "Cut bell peppers and onions into square pieces",
+      "Mix yogurt",
+      "gram flour",
+      "ginger-garlic paste",
+      "lemon juice",
+      "red chili powder",
+      "turmeric powder",
+      "garam masala",
+      "coriander powder",
+      "cumin powder",
+      "chaat masala",
+      "and salt in a bowl to prepare the marinade",
+      "Add paneer cubes",
+      "bell peppers",
+      "and onions to the marinade",
+      "Mix gently to coat evenly",
+      "Cover and refrigerate for 30 minutes to 1 hour",
+      "Soak wooden skewers in water for 15 minutes (if using wooden skewers)",
+      "Skewer marinated paneer and vegetables alternately",
+      "Preheat a grill or oven to 200°C (392°F)",
+      "Grease the grill or baking tray with oil",
+      "Place skewers on the grill or tray",
+      "Cook for 10-12 minutes",
+      "turning occasionally",
+      "until paneer is golden and slightly charred",
+      "Brush with oil or butter for extra flavor",
+      "Serve hot with mint chutney and lemon wedges."
+    ],
+    "video": "https://youtu.be/5wbMJFZfBBc?si=1Ev-XZ_dgol2jnL-"
+  }
+]

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Results</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f7fc;
+        }
+
+        header, footer {
+            background-color: #fff;
+            padding: 15px 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        header .logo img {
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        header .logo span {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        footer button {
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        footer button:hover {
+            background-color: #0056b3;
+        }
+
+        main {
+            padding: 30px 40px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+            text-align: center;
+        }
+
+        .recipe-container {
+            margin-bottom: 40px;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .recipe-container:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        .recipe-image {
+            flex: 1;
+            text-align: center;
+            max-width: 250px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .recipe-image img {
+            width: 100%;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .recipe-details {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .ingredients, .instructions {
+            flex: 1;
+        }
+
+        .ingredients ul, .instructions ol {
+            padding-left: 20px;
+        }
+
+        .video-button {
+            display: inline-block;
+            padding: 12px 20px;
+            background-color: #007bff;
+            color: #fff;
+            border-radius: 5px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        .video-button:hover {
+            background-color: #0056b3;
+        }
+
+        .ingredients ul, .instructions ol {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .ingredients li, .instructions li {
+            padding: 5px 0;
+            font-size: 16px;
+        }
+
+        .recipe-container h3 {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .recipe-container h4 {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .recipe-container .instructions h4 {
+            margin-top: 20px;
+        }
+
+        .recipe-container .ingredients h4 {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="Mentor Logo">
+        <span>Meal Mentor</span>
+    </div>
+    <div class="auth-buttons">
+        <button onclick="window.location.href='profile.html';">Profile</button>
+    </div>
+</header>
+
+<main>
+    <h2>Recipe Results</h2>
+    <div id="recipes">
+        <!-- Recipes will be dynamically added here -->
+    </div>
+</main>
+
+<footer>
+    <button onclick="window.location.href='index.html';">Back to Home</button>
+</footer>
+
+<script>
+// Extracting the recipe name from URL
+const urlParams = new URLSearchParams(window.location.search);
+const recipeName = urlParams.get('recipe');
+
+// Fetch recipe data from the Express API endpoint
+fetch('http://localhost:3000/api/recipes')
+    .then(response => response.json())
+    .then(data => {
+        if (!recipeName || !data || data.length === 0) {
+            displayNotFound();
+            return;
+        }
+
+        const recipe = data.find(r =>
+            r.name.toLowerCase().trim() === recipeName.toLowerCase().trim()
+        );
+
+        if (recipe) {
+            displayRecipeDetails(recipe);
+        } else {
+            displayNotFound();
+        }
+    })
+    .catch(error => {
+        console.error("Error loading recipe data:", error);
+        const recipesContainer = document.getElementById("recipes");
+        recipesContainer.innerHTML = `
+            <div class="recipe-container">
+                <h3>Unable to load recipes. Please try again later.</h3>
+            </div>
+        `;
+    });
+
+// Function to display a recipe
+function displayRecipeDetails(recipe) {
+    const recipesContainer = document.getElementById("recipes");
+
+    const recipeContainer = document.createElement("div");
+    recipeContainer.classList.add("recipe-container");
+
+    // Recipe image and ingredients
+    const recipeImage = document.createElement("div");
+    recipeImage.classList.add("recipe-image");
+    recipeImage.innerHTML = `
+        <h3>${recipe.name}</h3>
+        <img src="${recipe.image || 'default-image.jpg'}" alt="${recipe.name}">
+        <div class="ingredients">
+            <h4>Ingredients</h4>
+            <ul>${generateIngredientsList(recipe)}</ul>
+        </div>
+    `;
+
+    // Recipe instructions (step-wise)
+    const recipeDetails = document.createElement("div");
+    recipeDetails.classList.add("recipe-details");
+    const videoLink = recipe.video
+        ? `<a href="${recipe.video}" class="video-button" target="_blank">Watch Recipe Video</a>`
+        : '';
+    recipeDetails.innerHTML = `
+        <div class="instructions">
+            <h4>Instructions</h4>
+            <ol>${generateStepwiseInstructions(recipe.instructions)}</ol>
+        </div>
+        ${videoLink}
+    `;
+
+    recipeContainer.appendChild(recipeImage);
+    recipeContainer.appendChild(recipeDetails);
+
+    recipesContainer.appendChild(recipeContainer);
+}
+
+// Generate ingredients list
+function generateIngredientsList(recipe) {
+    return recipe.ingredients.map(ingredient => `<li>${ingredient}</li>`).join('');
+}
+
+// Generate stepwise instructions
+function generateStepwiseInstructions(instructions) {
+    return instructions.map(step => `<li>${step}</li>`).join('');
+}
+
+// Function to display "Recipe Not Found" state
+function displayNotFound() {
+    const recipesContainer = document.getElementById("recipes");
+    recipesContainer.innerHTML = ` 
+        <div class="recipe-container">
+            <h3>No recipes found for your search.</h3>
+        </div>
+    `;
+}
+</script>
+
+</body>
+</html>
